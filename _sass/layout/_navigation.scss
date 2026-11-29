@@ -455,3 +455,28 @@
     }
   }
 }
+
+/* Keep the four primary links visible across pages and narrow screens. */
+#site-nav .visible-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+}
+
+#site-nav .visible-links > li {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  #site-nav .masthead__menu-item--lg {
+    flex-basis: 100%;
+    padding-right: 0;
+  }
+
+  #site-nav .visible-links a,
+  #site-nav #theme-toggle > button {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
+}
