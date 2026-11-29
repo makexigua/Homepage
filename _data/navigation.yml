@@ -16,3 +16,6 @@ main:
 
   - title: "作品集"
     url: /portfolio/
+
+  - title: "技能树"
+    url: /skills/
