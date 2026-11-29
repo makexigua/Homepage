@@ -57,7 +57,7 @@ html[data-theme="dark"] #skill-trunk{color-scheme:dark;}
 <circle cx="220" cy="244" r="3" fill="var(--core)"/><circle cx="500" cy="244" r="3" fill="var(--warm)"/>
 <!-- Sparse labels at the branch tips -->
 <text x="212" y="49" text-anchor="middle">前端</text>
-<text x="61" y="45" text-anchor="middle">Linux</text>
+<text x="61" y="45" text-anchor="middle">安卓 / iOS</text>
 <text x="78" y="246" text-anchor="middle">C++</text>
 <text x="210" y="279" text-anchor="middle">Python</text>
 <text x="522" y="50" text-anchor="middle">沟通</text>
